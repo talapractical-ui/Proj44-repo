@@ -1,0 +1,17 @@
+Generating embeddings...
+
+Accuracy: 0.755
+
+Classification Report
+              precision    recall  f1-score   support
+
+    Negative       0.77      0.72      0.74       496
+    Positive       0.74      0.79      0.77       504
+
+    accuracy                           0.76      1000
+   macro avg       0.76      0.75      0.75      1000
+weighted avg       0.76      0.76      0.75      1000
+
+Confusion Matrix
+[[356 140]
+ [105 399]]
